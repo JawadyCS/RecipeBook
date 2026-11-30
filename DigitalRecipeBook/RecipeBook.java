@@ -14,7 +14,7 @@ public class RecipeBook
         
     }
     
-    public void removeRecipe(Recipe r) {
+    public void removeRecipe(String name) {
         
     }
     

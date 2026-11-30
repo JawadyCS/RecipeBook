@@ -7,5 +7,6 @@
  */
 public class Main
 {
+    private static RecipeBook book = new RecipeBook();
     
 }
