@@ -11,3 +11,9 @@ public class Ingredient
     double quantity;
     Unit unit;
 }
+public Ingrediant(String name,double quantity,Unit unit)
+{
+    this.name = name;
+    this.quantity = quantity;
+    this.unit = unit;
+}

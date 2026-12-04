@@ -10,3 +10,11 @@ public class DessertRecipe extends Recipe
     int sweetness;
     
 }
+public DessertRecipe( int sweetness)
+{
+this.sweetness = sweetness;    
+    
+}
+
+
+

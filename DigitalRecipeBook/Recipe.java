@@ -16,3 +16,8 @@ public class Recipe
     ArrayList<Tag> tags;
     
 }
+public Recipe(String title,int servings)
+{
+    this.title = title;
+    this.servings = servings;
+}
