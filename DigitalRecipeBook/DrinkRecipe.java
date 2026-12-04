@@ -15,6 +15,9 @@ public class DrinkRecipe extends Recipe
         this.flavour = flavour;
     }
 }  
-
+    public String getflavour()
+    {
+        return flavour;
+    }
 
 

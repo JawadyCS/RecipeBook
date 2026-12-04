@@ -21,3 +21,11 @@ public class Recipe
         this.servings = servings;
     }
 }
+public String gettitle()
+{
+    return title;
+}
+public int getservings()
+{
+    return servings;
+}

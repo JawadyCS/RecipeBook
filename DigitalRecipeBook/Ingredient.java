@@ -18,3 +18,11 @@ public class Ingredient
         this.unit = unit;
     }
 }
+public String getname()
+{
+    return name;
+}
+public double getquantity
+{
+    return quantity;
+}

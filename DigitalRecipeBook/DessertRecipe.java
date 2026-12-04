@@ -15,7 +15,10 @@ public class DessertRecipe extends Recipe
         this.sweetness = sweetness;    
     }
 }
-
+public int getsweetness()
+{
+    return sweetness;
+}
 
 
 
