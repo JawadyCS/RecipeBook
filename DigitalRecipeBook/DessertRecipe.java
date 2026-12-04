@@ -9,12 +9,13 @@ public class DessertRecipe extends Recipe
 {
     int sweetness;
     
+    public DessertRecipe(String title, int servings, int sweetness)
+    {
+        super(title, servings);
+        this.sweetness = sweetness;    
+    }
 }
-public DessertRecipe( int sweetness)
-{
-this.sweetness = sweetness;    
-    
-}
+
 
 
 

@@ -7,11 +7,14 @@
  */
 public class DrinkRecipe extends Recipe
 {
- String flavour; 
+    String flavour; 
+ 
+    public DrinkRecipe(String title, int servings, String flavour)
+    {
+        super(title, servings);
+        this.flavour = flavour;
+    }
 }  
-public DrinkRecipe(String flavour)
-{
-    this.flavour = flavour;
-}
+
 
 

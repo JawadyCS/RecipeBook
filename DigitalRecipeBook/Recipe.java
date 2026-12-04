@@ -15,9 +15,9 @@ public class Recipe
     ArrayList<Double> ratings;
     ArrayList<Tag> tags;
     
-}
-public Recipe(String title,int servings)
-{
-    this.title = title;
-    this.servings = servings;
+    public Recipe(String title,int servings)
+    {
+        this.title = title;
+        this.servings = servings;
+    }
 }
