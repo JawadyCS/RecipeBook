@@ -19,6 +19,8 @@ public int getsweetness()
 {
     return sweetness;
 }
-
+public void setsweetness(int sweetness){
+    this.sweetness = sweetness;
+}
 
 

@@ -26,3 +26,9 @@ public double getquantity
 {
     return quantity;
 }
+public void setname(String name){
+    this.name = name;
+}
+public void setquantity(double quantity){
+    this.quantity = quantity;
+}

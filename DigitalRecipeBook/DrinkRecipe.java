@@ -19,5 +19,7 @@ public class DrinkRecipe extends Recipe
     {
         return flavour;
     }
-
+    public void setflavour(String flavour){
+        this.flavour = flavour;
+    }
 

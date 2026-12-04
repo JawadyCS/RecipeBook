@@ -29,3 +29,9 @@ public int getservings()
 {
     return servings;
 }
+public void title(String title){
+    this.title = title
+}
+public void servings(int servings){
+    this.servings = servings;
+}
