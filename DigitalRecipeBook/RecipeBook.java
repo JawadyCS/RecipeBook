@@ -32,19 +32,49 @@ public class RecipeBook
     }
     
     public ArrayList<Recipe> searchByTitle(String title) {
-        return null;
+        ArrayList<Recipe> matches = new ArrayList<>();
+        
+        for (Recipe recipe : recipes) {
+            if (recipe.getTitle().equalsIgnoreCase(title)) {
+                matches.add(recipe);
+            }
+        }
+        
+        return matches;
     }
     
     // We use String for parameter because..
     public ArrayList<Recipe> searchByIngredient(String name) {
-        return null;
+        ArrayList<Recipe> matches = new ArrayList<>();
+        
+        for (Recipe recipe : recipes) {
+            if (recipe.hasIngredient(name)) {
+                matches.add(recipe);
+            }
+        }
+        
+        return matches;
     }
     
     public ArrayList<Recipe> searchByTag(Tag tag) {
-        return null;
+        ArrayList<Recipe> matches = new ArrayList<>();
+        
+        for (Recipe recipe : recipes) {
+            if (recipe.hasTag(tag)) {
+                matches.add(recipe);
+            }
+        }
+        
+        return matches;
     }
     
-    public Recipe findByExactTitle(String title) {
+    public Recipe findByTitle(String title) {
+        for (Recipe recipe : recipes) {
+            if (recipe.getTitle().equalsIgnoreCase(title)) {
+                return recipe;
+            }
+        }
+        
         return null;
     }
     

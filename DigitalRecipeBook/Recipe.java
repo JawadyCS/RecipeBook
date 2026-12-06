@@ -57,19 +57,32 @@ public class Recipe
     }
     
     public boolean hasIngredient(String name) {
+        if (name == null || name.trim().equals("")) {
+            return false;
+        }
+        
+        name = name.toLowerCase();
+        
+        for (Ingredient ingredient : ingredients) {
+            String lowerCaseName = ingredient.getName().toLowerCase();
+            if (lowerCaseName.contains(name)) {
+                return true;
+            }
+        }
+        
         return false;
     }
     
     public void addStep(String step) {
-        
+       steps.add(step); 
     }
     
     public void addTag(Tag tag) {
-        
+        tags.add(tag);
     }
     
     public boolean hasTag(Tag tag) {
-        return false;
+        return tags.contains(tag);
     }
     
     /**
