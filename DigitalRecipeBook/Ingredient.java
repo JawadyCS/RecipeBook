@@ -52,4 +52,31 @@ public class Ingredient
         
         return false;
     }
+    
+    public boolean equals(Object other) {
+        // same object -> equal
+        if (this == other) {
+            return true;
+        }
+        
+        // different class -> not equal
+        if (getClass() != other.getClass()) {
+            return false;
+        }
+        
+        // safe conversion because we know they're of the same class
+        Ingredient oth = (Ingredient) other;
+        
+        // different name (case insensitive) -> not equal
+        if (!name.equalsIgnoreCase(oth.name)) {
+            return false;
+        }
+        
+        // different unit -> not equal
+        if (unit != oth.unit) {
+            return false;
+        }
+        
+        return true;
+    }
 }

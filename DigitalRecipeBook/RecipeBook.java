@@ -10,8 +10,13 @@ public class RecipeBook
 {
     ArrayList<Recipe> recipes = new ArrayList<>();
     
-    public void addRecipe(Recipe r) {
+    public boolean addRecipe(Recipe recipe) {
+        if (recipes.contains(recipe)) {
+            return false;
+        }
         
+        recipes.add(recipe);
+        return true;
     }
     
     public void removeRecipe(String name) {
@@ -37,5 +42,21 @@ public class RecipeBook
     
     public ArrayList<Recipe> searchByTag(Tag tag) {
         return null;
+    }
+    
+    public Recipe findByExactTitle(String title) {
+        return null;
+    }
+    
+    public ArrayList<Recipe> getTopRated() {
+        ArrayList<Recipe> topRated = new ArrayList<>();
+        
+        for (Recipe recipe : recipes) {
+            if (recipe.getAverageRating() >= 4) {
+                topRated.add(recipe);
+            }
+        }
+        
+        return topRated;
     }
 }

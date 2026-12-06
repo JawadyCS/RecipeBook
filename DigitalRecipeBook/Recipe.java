@@ -20,6 +20,10 @@ public class Recipe
     {
         this.title = title;
         this.servings = servings;
+        ingredients = new ArrayList<>();
+        steps = new ArrayList<>();
+        ratings = new ArrayList<>();
+        tags = new HashSet<>();
     }
     
     public String getTitle() {
