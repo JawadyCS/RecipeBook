@@ -14,12 +14,13 @@ public class DrinkRecipe extends Recipe
         super(title, servings);
         this.flavour = flavour;
     }
-}  
-    public String getflavour()
-    {
+    
+    public String getFlavour() {
         return flavour;
     }
-    public void setflavour(String flavour){
+    
+    public void setFlavour(String flavour) {
         this.flavour = flavour;
     }
+}
 

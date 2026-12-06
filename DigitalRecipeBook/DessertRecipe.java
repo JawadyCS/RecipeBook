@@ -14,13 +14,12 @@ public class DessertRecipe extends Recipe
         super(title, servings);
         this.sweetness = sweetness;    
     }
+    
+    public int getSweetness() {
+        return sweetness;
+    }
+    
+    public void setSweetness(int sweetness) {
+        this.sweetness = sweetness;
+    }
 }
-public int getsweetness()
-{
-    return sweetness;
-}
-public void setsweetness(int sweetness){
-    this.sweetness = sweetness;
-}
-
-
