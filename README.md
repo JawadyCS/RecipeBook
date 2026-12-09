@@ -46,7 +46,7 @@ Type a number from the menu and press Enter.
 | 4 | Search by title, ingredient or tag |
 | 5 | Show the full details of one recipe (type its exact title) |
 | 6 | Rate a recipe from 0 to 5 |
-| 7 | List top-rated recipes, highest first |
+| 7 | List top-rated recipes |
 | 8 | Scale a recipe to a new number of servings |
 | 9 | Add your own recipe |
 | 0 | Exit |

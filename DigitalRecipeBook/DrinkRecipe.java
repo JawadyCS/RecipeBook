@@ -29,9 +29,17 @@ public class DrinkRecipe extends Recipe
         return "Drink";
     }
     
+    public boolean getAlcoholic() {
+        return isAlcoholic;
+    }
+    
+    public void setAlcoholic(boolean isAlcoholic) {
+        this.isAlcoholic = isAlcoholic;
+    }
+    
     public String getSpecialInfo() {
         String text = " - Flavour: " + flavour + "\n";
-        text += " - Alcholic: " + isAlcoholic;
+        text += " - Alcoholic: " + isAlcoholic;
         
         return text;
     }

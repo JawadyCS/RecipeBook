@@ -1,6 +1,6 @@
 
 /**
- * Write a description of class DesertRecipe here.
+ * Write a description of class DessertRecipe here.
  *
  * @author (your name)
  * @version (a version number or a date)

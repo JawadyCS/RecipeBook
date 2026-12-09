@@ -34,8 +34,13 @@ public class Recipe
         return servings;
     }
     
-    public void setTitle(String title) {
+    public boolean setTitle(String title) {
+        if (title == null || title.trim().equals("")) {
+            return false;
+        }
+    
         this.title = title;
+        return true;
     }
     
     public boolean setServings(int servings) {
@@ -168,7 +173,7 @@ public class Recipe
         }
         
         // different class
-        if (getClass() != other.getClass()) {
+        if (other == null || getClass() != other.getClass()) {
             return false;
         }
         

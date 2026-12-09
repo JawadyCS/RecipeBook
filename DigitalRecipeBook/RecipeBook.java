@@ -8,7 +8,7 @@ import java.util.ArrayList;
  */
 public class RecipeBook
 {
-    ArrayList<Recipe> recipes = new ArrayList<>();
+    private ArrayList<Recipe> recipes = new ArrayList<>();
     
     public boolean addRecipe(Recipe recipe) {
         if (recipes.contains(recipe)) {
@@ -60,7 +60,7 @@ public class RecipeBook
         ArrayList<Recipe> matches = new ArrayList<>();
         
         for (Recipe recipe : recipes) {
-            if (recipe.getTitle().equalsIgnoreCase(title)) {
+            if (recipe.getTitle().toLowerCase().contains(title.toLowerCase())) {
                 matches.add(recipe);
             }
         }

@@ -7,9 +7,9 @@
  */
 public class Ingredient
 {
-    String name;
-    double quantity;
-    Unit unit;
+    private String name;
+    private double quantity;
+    private Unit unit;
     
     public Ingredient(String name, double quantity, Unit unit)
     {
@@ -30,8 +30,13 @@ public class Ingredient
         return unit;
     }
     
-    public void setName(String name) {
+    public boolean setName(String name) {
+        if (name == null || name.trim().equals("")) {
+            return false;
+        }
+    
         this.name = name;
+        return true;
     }
     
     public void setQuantity(double quantity) {
@@ -60,7 +65,7 @@ public class Ingredient
         }
         
         // different class -> not equal
-        if (getClass() != other.getClass()) {
+        if (other == null || getClass() != other.getClass()) {
             return false;
         }
         
