@@ -8,11 +8,13 @@
 public class DrinkRecipe extends Recipe
 {
     String flavour; 
+    boolean isAlcoholic;
  
-    public DrinkRecipe(String title, int servings, String flavour)
+    public DrinkRecipe(String title, int servings, String flavour, boolean isAlcoholic)
     {
         super(title, servings);
         this.flavour = flavour;
+        this.isAlcoholic = isAlcoholic;
     }
     
     public String getFlavour() {
@@ -21,6 +23,17 @@ public class DrinkRecipe extends Recipe
     
     public void setFlavour(String flavour) {
         this.flavour = flavour;
+    }
+    
+    public String getType() {
+        return "Drink";
+    }
+    
+    public String getSpecialInfo() {
+        String text = " - Flavour: " + flavour + "\n";
+        text += " - Alcholic: " + isAlcoholic;
+        
+        return text;
     }
 }
 

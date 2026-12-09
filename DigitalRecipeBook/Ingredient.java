@@ -79,4 +79,8 @@ public class Ingredient
         
         return true;
     }
+    
+    public String toString() {
+        return quantity + " " + unit + " " + name;
+    }
 }

@@ -9,12 +9,12 @@ import java.util.HashSet;
  */
 public class Recipe
 {
-    String title;
-    int servings;
-    ArrayList<Ingredient> ingredients;
-    ArrayList<String> steps;
-    ArrayList<Double> ratings;
-    HashSet<Tag> tags;
+    private String title;
+    private int servings;
+    private ArrayList<Ingredient> ingredients;
+    private ArrayList<String> steps;
+    private ArrayList<Double> ratings;
+    private HashSet<Tag> tags;
     
     public Recipe(String title,int servings)
     {
@@ -132,7 +132,54 @@ public class Recipe
         return false;
     }
     
+    public String getType() {
+        return "General";
+    }
+    
+    public String getSpecialInfo() {
+        return "none";
+    }
+    
     public String toString() {
-        return title;
+        String text = " " + title + "\n";
+        text += "  Servings: " + servings + "\n";
+        text += "  Rating: " + String.format("%.2f", getAverageRating()) + " (" + ratings.size() + ")" + "\n";
+        text += "  Tags: " + tags + "\n";
+        text += "  Special Information: " + "\n";
+        text += "  " + getSpecialInfo() + "\n";
+        
+        text += "  Ingredients: " + "\n";
+        for (Ingredient ingredient : ingredients) {
+            text += "   - " + ingredient + "\n";
+        }
+        
+        text += "  Steps: " + "\n";
+        for (int i = 0; i < steps.size(); i++) {
+            text += "   " + (i + 1) + ". " + steps.get(i) + "\n";
+        }
+        
+        return text;
+    }
+    
+    public boolean equals(Object other) {
+        // same object
+        if (this == other) {
+            return true;
+        }
+        
+        // different class
+        if (getClass() != other.getClass()) {
+            return false;
+        }
+        
+        // safe conversion
+        Recipe oth = (Recipe) other;
+        
+        // not same title
+        if (!title.equalsIgnoreCase(oth.title)) {
+            return false;
+        }
+        
+        return true;
     }
 }

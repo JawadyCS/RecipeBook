@@ -43,7 +43,7 @@ public class RecipeTest
     @Test
     public void testAverageRating()
     {
-        DrinkRecipe drinkRec1 = new DrinkRecipe("Milkshake", 1, "strawberry");
+        DrinkRecipe drinkRec1 = new DrinkRecipe("Milkshake", 1, "strawberry", false);
         assertEquals(true, drinkRec1.rate(4.0));
         assertEquals(true, drinkRec1.rate(5.0));
         assertEquals(false, drinkRec1.rate(6.0));

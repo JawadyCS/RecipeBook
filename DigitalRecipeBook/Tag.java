@@ -7,7 +7,7 @@
  */
 public enum Tag
 {
-    VEGETERIAN,
+    VEGETARIAN,
     VEGAN,
     GLUTEN_FREE,
     BREAKFAST,

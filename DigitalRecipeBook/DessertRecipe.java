@@ -7,19 +7,37 @@
  */
 public class DessertRecipe extends Recipe
 {
-    int sweetness;
+    private int sweetness;
     
+    /**
+     * Create a dessert recipe.
+     * sweetness must be 1-5. If an invalid value is entered, sweetness defaults to 1.
+     */
     public DessertRecipe(String title, int servings, int sweetness)
     {
         super(title, servings);
-        this.sweetness = sweetness;    
+        this.sweetness = 1;
+        setSweetness(sweetness);   
     }
     
     public int getSweetness() {
         return sweetness;
     }
     
-    public void setSweetness(int sweetness) {
-        this.sweetness = sweetness;
+    public boolean setSweetness(int sweetness) {
+        if (sweetness >= 1 && sweetness <= 5) {
+            this.sweetness = sweetness;
+            return true;
+        }
+        
+        return false;
+    }
+    
+    public String getType() {
+        return "Dessert";
+    }
+    
+    public String getSpecialInfo() {
+        return " - Sweetness (1-5): " + sweetness;
     }
 }
