@@ -7,8 +7,8 @@
  */
 public class DrinkRecipe extends Recipe
 {
-    String flavour; 
-    boolean isAlcoholic;
+    private String flavour; 
+    private boolean isAlcoholic;
  
     public DrinkRecipe(String title, int servings, String flavour, boolean isAlcoholic)
     {

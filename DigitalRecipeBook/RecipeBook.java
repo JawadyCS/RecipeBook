@@ -8,7 +8,11 @@ import java.util.ArrayList;
  */
 public class RecipeBook
 {
-    private ArrayList<Recipe> recipes = new ArrayList<>();
+    private ArrayList<Recipe> recipes;
+    
+    public RecipeBook() {
+        recipes = new ArrayList<>();
+    }
     
     public boolean addRecipe(Recipe recipe) {
         if (recipes.contains(recipe)) {
