@@ -28,11 +28,11 @@ A Java text-menu program that stores recipes and lets you search, rate and scale
 2. Click the address bar, type `cmd`, and press Enter. A terminal opens in that folder.
 3. Compile the Main file:
 
-    javac Main.java
+        javac Main.java
 
 4. Run the program: 
 
-    java Main
+        java Main
 
 ## How to use
 
